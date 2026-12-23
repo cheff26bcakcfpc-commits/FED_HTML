@@ -4,4 +4,3 @@
 
  ## HTML 5 semantic elements:
  https://cheff26bcakcfpc-commits.github.io/FED_HTML/second_program.html
- 
